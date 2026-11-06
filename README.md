@@ -115,5 +115,22 @@ How to Use
 2. Open it in Microsoft Power BI Desktop.
 3. Explore the three report pages.
 4. Use available slicers and visual interactions to analyze the data.
+   
+## Business Insights & Recommendations
 
+### 1. Strong Repeat Purchasing Behaviour
+- **Finding:** 336 out of 356 customers are repeat customers (94.38%).
+- **Recommendation:** Analyse purchase frequency and customer segments to identify opportunities for retention and personalised offers.
+
+### 2. Healthy Overall Profitability
+- **Finding:** NovaMart generated £1.32M in sales and £569.30K in profit, with a 43.05% profit margin.
+- **Recommendation:** Compare product-level margins to identify profitable categories and potential pricing improvements.
+
+### 3. Sales Target Performance Requires Investigation
+- **Finding:** Overall sales target achievement is 13.64%.
+- **Recommendation:** Investigate whether the gap is driven by unrealistic targets, underperforming products, or differences in reporting periods.
+
+### 4. Product Performance Opportunities
+- **Finding:** The dashboard tracks sales across 30 products.
+- **Recommendation:** Identify high-revenue and high-margin products to support inventory and promotional decisions.
 Created as a data analytics portfolio project to demonstrate Power BI reporting, DAX calculations, data modeling, and retail business analysis.
